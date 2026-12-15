@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>박송은 | Web & Commerce Designer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 상단 헤더 -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">SONGEUN.P</a>
+      <nav class="nav">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="mailto:your-email@example.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 인트로 섹션 -->
+  <section class="hero container">
+    <p class="hero-tag">WEB DESIGNER & FRONT-END PUBLISHER</p>
+    <h1 class="hero-title">
+      브랜드의 가치를 높이는 커머스 구축과<br />
+      직관적인 웹 경험을 설계합니다.
+    </h1>
+    <p class="hero-desc">
+      6년 차 웹디자이너 · 카페24 자사몰 구축 · HTML/CSS/JS 퍼블리싱 · 상세페이지 및 패키지 디자인
+    </p>
+  </section>
+
+  <!-- 포트폴리오 섹션 -->
+  <main id="work" class="container work-section">
+    <!-- 카테고리 필터 버튼 -->
+    <div class="filter-tabs" id="filterTabs">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="commerce">Web / Commerce</button>
+      <button class="filter-btn" data-category="detail">Detail Page</button>
+      <button class="filter-btn" data-category="package">Package / Print</button>
+    </div>
+
+    <!-- 프로젝트 카드 그리드 (JSON에서 자동 렌더링) -->
+    <div class="project-grid" id="projectGrid"></div>
+  </main>
+
+  <!-- 경력 및 스킬 요약 섹션 -->
+  <section id="about" class="about-section">
+    <div class="container about-inner">
+      <div class="about-col">
+        <h2>Skills & Tools</h2>
+        <ul class="skill-list">
+          <li><strong>Design:</strong> Figma, Adobe Photoshop, Illustrator</li>
+          <li><strong>Web & Dev:</strong> HTML5, CSS3, JavaScript, Cafe24 SmartDesign</li>
+          <li><strong>AI & Workflow:</strong> Midjourney, Cursor, Git / GitHub</li>
+        </ul>
+      </div>
+      <div class="about-col">
+        <h2>Core Experience</h2>
+        <p>
+          이커머스 자사몰 구축부터 프로모션 상세페이지, 패키지 인쇄물까지 브랜드 런칭과 운영에 필요한
+          전방위 비주얼 및 프론트엔드 퍼블리싱 실무를 담당해 왔습니다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 푸터 -->
+  <footer class="footer container">
+    <p>© 2026 Park Songeun. All rights reserved.</p>
+  </footer>
+
+  <!-- 상세보기 모달 팝업 -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="닫기">&times;</button>
+      <div class="modal-header">
+        <span class="modal-category" id="modalCategory"></span>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-summary" id="modalSummary"></p>
+        
+        <div class="modal-meta">
+          <div><strong>기여도</strong><span id="modalRole"></span></div>
+          <div><strong>기간</strong><span id="modalPeriod"></span></div>
+          <div><strong>사용 툴</strong><span id="modalTools"></span></div>
+          <div id="modalLinkWrap"><strong>라이브 사이트</strong><a id="modalLink" href="#" target="_blank" rel="noopener">사이트 바로가기 ↗</a></div>
+        </div>
+      </div>
+
+      <!-- 상세 이미지 스크롤 영역 -->
+      <div class="modal-body" id="modalImages"></div>
+    </div>
+  </div>
+
+  <script>
+    let allProjects = [];
+
+    // 1. JSON 데이터 불러오기
+    async function loadProjects() {
+      try {
+        const res = await fetch('./projects.json');
+        allProjects = await res.json();
+        renderProjects('all');
+      } catch (err) {
+        console.error('프로젝트 데이터를 불러오는 중 오류 발생:', err);
+      }
+    }
+
+    // 2. 프로젝트 카드 렌더링
+    function renderProjects(category) {
+      const grid = document.getElementById('projectGrid');
+      const filtered = category === 'all' 
+        ? allProjects 
+        : allProjects.filter(item => item.category === category);
+
+      grid.innerHTML = filtered.map(project => `
+        <article class="project-card" onclick="openModal('${project.id}')">
+          <div class="card-thumb">
+            <img src="${project.thumbnail}" alt="${project.title}" loading="lazy" />
+          </div>
+          <div class="card-info">
+            <span class="card-cat">${project.categoryLabel}</span>
+            <h3 class="card-title">${project.title}</h3>
+            <p class="card-sub">${project.subtitle}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // 3. 필터 버튼 이벤트
+    document.getElementById('filterTabs').addEventListener('click', (e) => {
+      if (!e.target.classList.contains('filter-btn')) return;
+      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+      e.target.classList.add('active');
+      renderProjects(e.target.dataset.category);
+    });
+
+    // 4. 모달 열기/닫기
+    const modal = document.getElementById('projectModal');
+
+    function openModal(id) {
+      const item = allProjects.find(p => p.id === id);
+      if (!item) return;
+
+      document.getElementById('modalCategory').textContent = item.categoryLabel;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalSummary').textContent = item.description;
+      document.getElementById('modalRole').textContent = item.role;
+      document.getElementById('modalPeriod').textContent = item.period;
+      document.getElementById('modalTools').textContent = item.tools;
+
+      const linkWrap = document.getElementById('modalLinkWrap');
+      const linkEl = document.getElementById('modalLink');
+      if (item.liveUrl) {
+        linkWrap.style.display = 'block';
+        linkEl.href = item.liveUrl;
+      } else {
+        linkWrap.style.display = 'none';
+      }
+
+      const imgContainer = document.getElementById('modalImages');
+      imgContainer.innerHTML = item.detailImages.map(src => 
+        `<img src="${src}" alt="${item.title} 상세 이미지" loading="lazy" />`
+      ).join('');
+
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('modalClose').addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    loadProjects();
+  </script>
+</body>
+</html>

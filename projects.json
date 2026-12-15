@@ -1,0 +1,51 @@
+[
+  {
+    "id": "proj-01",
+    "category": "commerce",
+    "categoryLabel": "Web / Commerce",
+    "title": "자사몰 메인 리뉴얼 및 카페24 구축",
+    "subtitle": "반응형 커스텀 스킨 코딩 및 상품 상세 UI 개선",
+    "description": "브랜드 리뉴얼에 맞춰 카페24 스마트디자인 기반으로 메인 페이지와 카테고리 레이아웃을 전면 재구축했습니다. 모바일 구매 전환율을 높이기 위해 GNB와 퀵 메뉴 동선을 최적화했습니다.",
+    "role": "디자인 100% · 퍼블리싱(HTML/CSS/JS) 100%",
+    "period": "2026.03 - 2026.05",
+    "tools": "Figma, Cafe24, VS Code, Photoshop",
+    "liveUrl": "https://example.com",
+    "thumbnail": "images/thumb-01.webp",
+    "detailImages": [
+      "images/detail-01-1.webp",
+      "images/detail-01-2.webp"
+    ]
+  },
+  {
+    "id": "proj-02",
+    "category": "detail",
+    "categoryLabel": "Detail Page",
+    "title": "신제품 런칭 프로모션 상세페이지",
+    "subtitle": "제품 소구점 기획 및 고화질 컷 보정 · 레이아웃 디자인",
+    "description": "신규 라인업 출시를 위한 상세페이지로, 핵심 성분과 사용감을 직관적인 인포그래픽과 GIF 연출로 구성했습니다.",
+    "role": "기획 50% · 디자인 100%",
+    "period": "2026.02",
+    "tools": "Photoshop, Illustrator, Midjourney",
+    "liveUrl": "",
+    "thumbnail": "images/thumb-02.webp",
+    "detailImages": [
+      "images/detail-02-1.webp"
+    ]
+  },
+  {
+    "id": "proj-03",
+    "category": "package",
+    "categoryLabel": "Package / Print",
+    "title": "제품 단상자 및 라벨 패키지 디자인",
+    "subtitle": "별색 인쇄 데이터 작업 및 3D 목업 시안 제작",
+    "description": "브랜드 톤앤매너를 반영한 단상자 칼선 디자인 및 후가공(무광 코팅, 형압) 사양을 설계하여 인쇄용 원본 데이터를 납품했습니다.",
+    "role": "디자인 100%",
+    "period": "2026.01",
+    "tools": "Illustrator, Photoshop",
+    "liveUrl": "",
+    "thumbnail": "images/thumb-03.webp",
+    "detailImages": [
+      "images/detail-03-1.webp"
+    ]
+  }
+]
