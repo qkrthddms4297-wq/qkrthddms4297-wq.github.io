@@ -1,56 +1,56 @@
 [
   {
-    "id": "p1",
-    "wide": true,
-    "category": "web",
-    "categoryLabel": "Web / Commerce",
+    "id": "proj-01",
+    "featured": true,
+    "category": "commerce",
+    "categoryLabel": "Web / Cafe24",
     "year": "2026",
-    "title": "Project 01 — Featured Wide Card",
-    "subtitle": "wide: true 설정 시 2단 그리드 전체 너비(16:9)로 표시되는 대표 프로젝트 카드",
-    "description": "프로젝트 상세 설명 영역입니다.",
-    "role": "Design 100% · Publishing 100%",
-    "period": "2026.01 - 2026.03",
-    "tools": "Figma, Cafe24, HTML/CSS/JS",
+    "title": "자사몰 메인 리뉴얼 및 카페24 반응형 구축",
+    "subtitle": "브랜드 아이덴티티 반영 스킨 커스터마이징 및 구매 전환 UI 개선",
+    "description": "카페24 스마트디자인 기반으로 메인 섹션, 카테고리 네비게이션, 모바일 구매 동선을 재설계했습니다.",
+    "role": "디자인 100% · 퍼블리싱 100%",
+    "period": "2026.03 - 2026.05",
+    "tools": "Figma, Cafe24, HTML5, CSS3, JavaScript",
     "liveUrl": "https://example.com",
-    "thumbnail": "https://placehold.co/1200x675/f4f4f5/666666?text=FEATURED+16:9",
+    "thumbnail": "https://placehold.co/1440x810/e6e4dc/222222?text=FEATURED+CASE+STUDY+(16:9)",
     "detailImages": [
-      "https://placehold.co/1000x1400/f4f4f5/666666?text=DETAIL+IMAGE+01"
+      "https://placehold.co/1200x1600/f5f4f0/333333?text=DETAIL+VIEW+01"
     ]
   },
   {
-    "id": "p2",
-    "wide": false,
+    "id": "proj-02",
+    "featured": false,
     "category": "detail",
     "categoryLabel": "Detail Page",
     "year": "2026",
-    "title": "Project 02 — Half Grid Card",
-    "subtitle": "wide: false 설정 시 2열 반칸(4:3)으로 나란히 배치되는 카드",
-    "description": "상세페이지 프로젝트 설명 영역입니다.",
-    "role": "Design 100%",
+    "title": "신제품 런칭 프로모션 상세페이지",
+    "subtitle": "제품 소구점 설계 및 비주얼 연출·고해상도 리터칭",
+    "description": "신규 라인업 출시를 위한 상세페이지로 핵심 특징과 사용 흐름을 직관적인 섹션 구성으로 풀어냈습니다.",
+    "role": "기획 50% · 디자인 100%",
     "period": "2026.02",
-    "tools": "Photoshop, Illustrator",
+    "tools": "Photoshop, Illustrator, Midjourney",
     "liveUrl": "",
-    "thumbnail": "https://placehold.co/800x600/f4f4f5/666666?text=CARD+4:3",
+    "thumbnail": "https://placehold.co/1000x750/e6e4dc/222222?text=DETAIL+PAGE+(4:3)",
     "detailImages": [
-      "https://placehold.co/1000x1400/f4f4f5/666666?text=DETAIL+IMAGE+02"
+      "https://placehold.co/1200x1600/f5f4f0/333333?text=DETAIL+VIEW+02"
     ]
   },
   {
-    "id": "p3",
-    "wide": false,
-    "category": "graphic",
-    "categoryLabel": "Package / Graphic",
+    "id": "proj-03",
+    "featured": false,
+    "category": "package",
+    "categoryLabel": "Package / Print",
     "year": "2025",
-    "title": "Project 03 — Half Grid Card",
-    "subtitle": "패키지 및 인쇄 그래픽 작업물 카드 영역",
-    "description": "패키지 인쇄물 설명 영역입니다.",
-    "role": "Design 100%",
+    "title": "단상자 및 라벨 패키지 디자인",
+    "subtitle": "패키지 구조·인쇄 데이터 작업 및 제품 목업 제작",
+    "description": "브랜드 무드에 맞춘 패키지 그래픽과 인쇄용 데이터, 목업 비주얼을 제작했습니다.",
+    "role": "디자인 100%",
     "period": "2025.11",
     "tools": "Illustrator, Photoshop",
     "liveUrl": "",
-    "thumbnail": "https://placehold.co/800x600/f4f4f5/666666?text=CARD+4:3",
+    "thumbnail": "https://placehold.co/1000x750/e6e4dc/222222?text=PACKAGE+DESIGN+(4:3)",
     "detailImages": [
-      "https://placehold.co/1000x1400/f4f4f5/666666?text=DETAIL+IMAGE+03"
+      "https://placehold.co/1200x1600/f5f4f0/333333?text=DETAIL+VIEW+03"
     ]
   }
 ]
