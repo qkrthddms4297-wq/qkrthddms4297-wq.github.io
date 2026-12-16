@@ -1,56 +1,78 @@
-[
-  {
-    "id": "proj-01",
-    "featured": true,
-    "category": "commerce",
-    "categoryLabel": "Web / Cafe24",
-    "year": "2026",
-    "title": "자사몰 메인 리뉴얼 및 카페24 반응형 구축",
-    "subtitle": "브랜드 아이덴티티 반영 스킨 커스터마이징 및 구매 전환 UI 개선",
-    "description": "카페24 스마트디자인 기반으로 메인 섹션, 카테고리 네비게이션, 모바일 구매 동선을 재설계했습니다.",
-    "role": "디자인 100% · 퍼블리싱 100%",
-    "period": "2026.03 - 2026.05",
-    "tools": "Figma, Cafe24, HTML5, CSS3, JavaScript",
-    "liveUrl": "https://example.com",
-    "thumbnail": "https://placehold.co/1440x810/e6e4dc/222222?text=FEATURED+CASE+STUDY+(16:9)",
-    "detailImages": [
-      "https://placehold.co/1200x1600/f5f4f0/333333?text=DETAIL+VIEW+01"
-    ]
-  },
-  {
-    "id": "proj-02",
-    "featured": false,
-    "category": "detail",
-    "categoryLabel": "Detail Page",
-    "year": "2026",
-    "title": "신제품 런칭 프로모션 상세페이지",
-    "subtitle": "제품 소구점 설계 및 비주얼 연출·고해상도 리터칭",
-    "description": "신규 라인업 출시를 위한 상세페이지로 핵심 특징과 사용 흐름을 직관적인 섹션 구성으로 풀어냈습니다.",
-    "role": "기획 50% · 디자인 100%",
-    "period": "2026.02",
-    "tools": "Photoshop, Illustrator, Midjourney",
-    "liveUrl": "",
-    "thumbnail": "https://placehold.co/1000x750/e6e4dc/222222?text=DETAIL+PAGE+(4:3)",
-    "detailImages": [
-      "https://placehold.co/1200x1600/f5f4f0/333333?text=DETAIL+VIEW+02"
-    ]
-  },
-  {
-    "id": "proj-03",
-    "featured": false,
-    "category": "package",
-    "categoryLabel": "Package / Print",
-    "year": "2025",
-    "title": "단상자 및 라벨 패키지 디자인",
-    "subtitle": "패키지 구조·인쇄 데이터 작업 및 제품 목업 제작",
-    "description": "브랜드 무드에 맞춘 패키지 그래픽과 인쇄용 데이터, 목업 비주얼을 제작했습니다.",
-    "role": "디자인 100%",
-    "period": "2025.11",
-    "tools": "Illustrator, Photoshop",
-    "liveUrl": "",
-    "thumbnail": "https://placehold.co/1000x750/e6e4dc/222222?text=PACKAGE+DESIGN+(4:3)",
-    "detailImages": [
-      "https://placehold.co/1200x1600/f5f4f0/333333?text=DETAIL+VIEW+03"
-    ]
-  }
-]
+{
+  "projects": [
+    {
+      "id": "proj-01",
+      "code": "PROJECT 01",
+      "year": "2026",
+      "category": "Café & bakery · Framer",
+      "title": "CAFEHAUS",
+      "summary": "A character-filled café website with animated storytelling, a browsable menu and table enquiries.",
+      "specs": ["9 pages", "2 CMS collections"],
+      "thumbnail": "https://placehold.co/800x500/eceae4/111111?text=CAFEHAUS",
+      "gallery": [
+        "https://placehold.co/1200x750/eceae4/111111?text=CAFEHAUS+PREVIEW+01"
+      ]
+    },
+    {
+      "id": "proj-02",
+      "code": "PROJECT 02",
+      "year": "2026",
+      "category": "Interior & architecture · Framer",
+      "title": "VAYRA",
+      "summary": "An editorial portfolio template for interior designers and architecture studios.",
+      "specs": ["11 pages", "2 CMS collections"],
+      "thumbnail": "https://placehold.co/800x500/eceae4/111111?text=VAYRA",
+      "gallery": [
+        "https://placehold.co/1200x750/eceae4/111111?text=VAYRA+PREVIEW+01"
+      ]
+    },
+    {
+      "id": "proj-03",
+      "code": "PROJECT 03",
+      "year": "2026",
+      "category": "Travel & tourism · Framer",
+      "title": "Travellgo",
+      "summary": "An expressive travel website with an interactive globe, tour itineraries and destination discovery.",
+      "specs": ["10 layouts", "3 CMS collections"],
+      "thumbnail": "https://placehold.co/800x500/eceae4/111111?text=Travellgo",
+      "gallery": [
+        "https://placehold.co/1200x750/eceae4/111111?text=Travellgo+PREVIEW+01"
+      ]
+    },
+    {
+      "id": "proj-04",
+      "code": "PROJECT 04",
+      "year": "2026",
+      "category": "NGO & charity · Framer",
+      "title": "Goodfolk",
+      "summary": "A nonprofit website with three hero variations, cause pages and volunteering experiences.",
+      "specs": ["15 pages", "6 CMS collections"],
+      "thumbnail": "https://placehold.co/800x500/eceae4/111111?text=Goodfolk",
+      "gallery": [
+        "https://placehold.co/1200x750/eceae4/111111?text=Goodfolk+PREVIEW+01"
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "value": "45",
+      "label": "Featured page layouts",
+      "sub": "Clear, consistent user journeys"
+    },
+    {
+      "value": "13",
+      "label": "Featured CMS collections",
+      "sub": "Flexible content systems"
+    },
+    {
+      "value": "7",
+      "label": "Marketplace templates",
+      "sub": "From design to release"
+    },
+    {
+      "value": "5",
+      "label": "Industries designed for",
+      "sub": "Distinct digital experiences"
+    }
+  ]
+}
