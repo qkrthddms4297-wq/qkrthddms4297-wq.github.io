@@ -1,51 +1,56 @@
 [
   {
-    "id": "proj-01",
-    "category": "commerce",
+    "id": "p1",
+    "wide": true,
+    "category": "web",
     "categoryLabel": "Web / Commerce",
-    "title": "자사몰 메인 리뉴얼 및 카페24 구축",
-    "subtitle": "반응형 커스텀 스킨 코딩 및 상품 상세 UI 개선",
-    "description": "브랜드 리뉴얼에 맞춰 카페24 스마트디자인 기반으로 메인 페이지와 카테고리 레이아웃을 전면 재구축했습니다. 모바일 구매 전환율을 높이기 위해 GNB와 퀵 메뉴 동선을 최적화했습니다.",
-    "role": "디자인 100% · 퍼블리싱(HTML/CSS/JS) 100%",
-    "period": "2026.03 - 2026.05",
-    "tools": "Figma, Cafe24, VS Code, Photoshop",
+    "year": "2026",
+    "title": "Project 01 — Featured Wide Card",
+    "subtitle": "wide: true 설정 시 2단 그리드 전체 너비(16:9)로 표시되는 대표 프로젝트 카드",
+    "description": "프로젝트 상세 설명 영역입니다.",
+    "role": "Design 100% · Publishing 100%",
+    "period": "2026.01 - 2026.03",
+    "tools": "Figma, Cafe24, HTML/CSS/JS",
     "liveUrl": "https://example.com",
-    "thumbnail": "images/thumb-01.webp",
+    "thumbnail": "https://placehold.co/1200x675/f4f4f5/666666?text=FEATURED+16:9",
     "detailImages": [
-      "images/detail-01-1.webp",
-      "images/detail-01-2.webp"
+      "https://placehold.co/1000x1400/f4f4f5/666666?text=DETAIL+IMAGE+01"
     ]
   },
   {
-    "id": "proj-02",
+    "id": "p2",
+    "wide": false,
     "category": "detail",
     "categoryLabel": "Detail Page",
-    "title": "신제품 런칭 프로모션 상세페이지",
-    "subtitle": "제품 소구점 기획 및 고화질 컷 보정 · 레이아웃 디자인",
-    "description": "신규 라인업 출시를 위한 상세페이지로, 핵심 성분과 사용감을 직관적인 인포그래픽과 GIF 연출로 구성했습니다.",
-    "role": "기획 50% · 디자인 100%",
+    "year": "2026",
+    "title": "Project 02 — Half Grid Card",
+    "subtitle": "wide: false 설정 시 2열 반칸(4:3)으로 나란히 배치되는 카드",
+    "description": "상세페이지 프로젝트 설명 영역입니다.",
+    "role": "Design 100%",
     "period": "2026.02",
-    "tools": "Photoshop, Illustrator, Midjourney",
+    "tools": "Photoshop, Illustrator",
     "liveUrl": "",
-    "thumbnail": "images/thumb-02.webp",
+    "thumbnail": "https://placehold.co/800x600/f4f4f5/666666?text=CARD+4:3",
     "detailImages": [
-      "images/detail-02-1.webp"
+      "https://placehold.co/1000x1400/f4f4f5/666666?text=DETAIL+IMAGE+02"
     ]
   },
   {
-    "id": "proj-03",
-    "category": "package",
-    "categoryLabel": "Package / Print",
-    "title": "제품 단상자 및 라벨 패키지 디자인",
-    "subtitle": "별색 인쇄 데이터 작업 및 3D 목업 시안 제작",
-    "description": "브랜드 톤앤매너를 반영한 단상자 칼선 디자인 및 후가공(무광 코팅, 형압) 사양을 설계하여 인쇄용 원본 데이터를 납품했습니다.",
-    "role": "디자인 100%",
-    "period": "2026.01",
+    "id": "p3",
+    "wide": false,
+    "category": "graphic",
+    "categoryLabel": "Package / Graphic",
+    "year": "2025",
+    "title": "Project 03 — Half Grid Card",
+    "subtitle": "패키지 및 인쇄 그래픽 작업물 카드 영역",
+    "description": "패키지 인쇄물 설명 영역입니다.",
+    "role": "Design 100%",
+    "period": "2025.11",
     "tools": "Illustrator, Photoshop",
     "liveUrl": "",
-    "thumbnail": "images/thumb-03.webp",
+    "thumbnail": "https://placehold.co/800x600/f4f4f5/666666?text=CARD+4:3",
     "detailImages": [
-      "images/detail-03-1.webp"
+      "https://placehold.co/1000x1400/f4f4f5/666666?text=DETAIL+IMAGE+03"
     ]
   }
 ]
